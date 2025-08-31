@@ -88,39 +88,6 @@ export default function GalleryContentPage() {
                 const data=editor.getData()
                 setDescription(data);
               }}
-              config={{
-                toolbar: [
-                  "heading",
-                  "|",
-                  "bold",
-                  "italic",
-                  "link",
-                  "bulletedList",
-                  "numberedList",
-                  "blockQuote",
-                  "|",
-                  "undo",
-                  "redo",
-                  "|",
-                  "fontColor",
-                  "fontBackgroundColor",
-                  "fontSize",
-                  "alignment",
-                ],
-                fontColor: {
-                  colors: [
-                    { color: "hsl(0, 0%, 0%)", label: "Black" },
-                    { color: "hsl(0, 75%, 60%)", label: "Red" },
-                    { color: "hsl(30, 75%, 60%)", label: "Orange" },
-                    { color: "hsl(60, 75%, 60%)", label: "Yellow" },
-                    { color: "hsl(90, 75%, 60%)", label: "Light Green" },
-                    { color: "hsl(120, 75%, 60%)", label: "Green" },
-                    { color: "hsl(180, 75%, 60%)", label: "Cyan" },
-                    { color: "hsl(240, 75%, 60%)", label: "Blue" },
-                    { color: "hsl(300, 75%, 60%)", label: "Purple" },
-                  ],
-                },
-              }}
             />
           )}
         </div>
