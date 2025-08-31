@@ -22,12 +22,17 @@ const nextConfig = {
         hostname: "pub-b7fd9c30cdbf439183b75041f5f71b92.r2.dev",
         port: ""
       },
-      {
-        protocol: "http", 
-        hostname: "localhost",
-        port: "3001",
-        pathname: "/uploads/users/**", // optional filter
+       {
+        protocol: "https", 
+        hostname: "my-portfolio-backend-c7nf.onrender.com",
+        pathname: "/uploads/users/**", 
       },
+      // {
+      //   protocol: "http", 
+      //   hostname: "localhost",
+      //   port: "3001",
+      //   pathname: "/uploads/users/**", // optional filter
+      // },
     ]
   }
 };
