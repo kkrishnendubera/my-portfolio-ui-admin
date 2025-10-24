@@ -25,7 +25,7 @@ const nextConfig = {
        {
         protocol: "https", 
         hostname: "my-portfolio-backend-c7nf.onrender.com",
-        pathname: "/uploads/users/**", 
+         pathname: "/uploads/**", 
       },
       // {
       //   protocol: "http", 

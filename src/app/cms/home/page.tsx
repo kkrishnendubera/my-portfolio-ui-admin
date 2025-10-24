@@ -107,7 +107,7 @@ export default function HomePage() {
       },
     });
   };
-
+ console.log(profileImage,'profileImage')
   if (isLoading) return <p className="p-6">Loading...</p>;
 
   return (
